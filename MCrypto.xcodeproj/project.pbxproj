@@ -1,0 +1,543 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		FD175E8E2E602732006AE656 /* MCryptoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD175E8D2E602732006AE656 /* MCryptoApp.swift */; };
+		FD175E902E602732006AE656 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD175E8F2E602732006AE656 /* ContentView.swift */; };
+		FD175E922E602734006AE656 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FD175E912E602734006AE656 /* Assets.xcassets */; };
+		FD175E952E602734006AE656 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FD175E942E602734006AE656 /* Preview Assets.xcassets */; };
+		FD175E9D2E6029C9006AE656 /* NetworkClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD175E9C2E6029C9006AE656 /* NetworkClient.swift */; };
+		FD175E9F2E602A55006AE656 /* NetworkError.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD175E9E2E602A55006AE656 /* NetworkError.swift */; };
+		FD175EA12E602A5D006AE656 /* Endpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD175EA02E602A5D006AE656 /* Endpoint.swift */; };
+		FD175EA32E602C07006AE656 /* APIServiceClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD175EA22E602C07006AE656 /* APIServiceClient.swift */; };
+		FD175EA52E602FE1006AE656 /* APIServiceMockClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD175EA42E602FE1006AE656 /* APIServiceMockClient.swift */; };
+		FD175EB12E603446006AE656 /* ServiceConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD175EB02E603446006AE656 /* ServiceConstants.swift */; };
+		FD175EB52E603598006AE656 /* CoinGeckoService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD175EB42E603598006AE656 /* CoinGeckoService.swift */; };
+		FD175EB72E6036F4006AE656 /* Coin.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD175EB62E6036F4006AE656 /* Coin.swift */; };
+		FD175EB92E603761006AE656 /* CoinGeckoListService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD175EB82E603761006AE656 /* CoinGeckoListService.swift */; };
+		FD175EBC2E603CF1006AE656 /* CoinGeckoEndpoints.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD175EBB2E603CF1006AE656 /* CoinGeckoEndpoints.swift */; };
+		FD175EC02E60441F006AE656 /* FetchCoinUsecase.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD175EBF2E60441F006AE656 /* FetchCoinUsecase.swift */; };
+		FD175EC32E60654E006AE656 /* CoinListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD175EC22E60654E006AE656 /* CoinListViewModel.swift */; };
+		FD175EC62E606775006AE656 /* CoinListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD175EC52E606775006AE656 /* CoinListView.swift */; };
+		FD175ECA2E606C16006AE656 /* AlertItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD175EC92E606C16006AE656 /* AlertItem.swift */; };
+		FD175ECE2E606E50006AE656 /* AppContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD175ECD2E606E50006AE656 /* AppContainer.swift */; };
+		FD175ED02E61FA02006AE656 /* CoinDetails.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD175ECF2E61FA02006AE656 /* CoinDetails.swift */; };
+		FD175ED22E61FB80006AE656 /* CoinDetailsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD175ED12E61FB80006AE656 /* CoinDetailsViewModel.swift */; };
+		FD175ED42E61FCEE006AE656 /* FetchCoinDetailUsecase.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD175ED32E61FCEE006AE656 /* FetchCoinDetailUsecase.swift */; };
+		FD175ED62E61FEB4006AE656 /* CoinDetailsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD175ED52E61FEB4006AE656 /* CoinDetailsView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		FD175E8A2E602732006AE656 /* MCrypto.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MCrypto.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FD175E8D2E602732006AE656 /* MCryptoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MCryptoApp.swift; sourceTree = "<group>"; };
+		FD175E8F2E602732006AE656 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		FD175E912E602734006AE656 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FD175E942E602734006AE656 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		FD175E9C2E6029C9006AE656 /* NetworkClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkClient.swift; sourceTree = "<group>"; };
+		FD175E9E2E602A55006AE656 /* NetworkError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkError.swift; sourceTree = "<group>"; };
+		FD175EA02E602A5D006AE656 /* Endpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Endpoint.swift; sourceTree = "<group>"; };
+		FD175EA22E602C07006AE656 /* APIServiceClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIServiceClient.swift; sourceTree = "<group>"; };
+		FD175EA42E602FE1006AE656 /* APIServiceMockClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIServiceMockClient.swift; sourceTree = "<group>"; };
+		FD175EB02E603446006AE656 /* ServiceConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServiceConstants.swift; sourceTree = "<group>"; };
+		FD175EB42E603598006AE656 /* CoinGeckoService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoinGeckoService.swift; sourceTree = "<group>"; };
+		FD175EB62E6036F4006AE656 /* Coin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Coin.swift; sourceTree = "<group>"; };
+		FD175EB82E603761006AE656 /* CoinGeckoListService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoinGeckoListService.swift; sourceTree = "<group>"; };
+		FD175EBB2E603CF1006AE656 /* CoinGeckoEndpoints.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoinGeckoEndpoints.swift; sourceTree = "<group>"; };
+		FD175EBF2E60441F006AE656 /* FetchCoinUsecase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FetchCoinUsecase.swift; sourceTree = "<group>"; };
+		FD175EC22E60654E006AE656 /* CoinListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoinListViewModel.swift; sourceTree = "<group>"; };
+		FD175EC52E606775006AE656 /* CoinListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoinListView.swift; sourceTree = "<group>"; };
+		FD175EC92E606C16006AE656 /* AlertItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertItem.swift; sourceTree = "<group>"; };
+		FD175ECD2E606E50006AE656 /* AppContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppContainer.swift; sourceTree = "<group>"; };
+		FD175ECF2E61FA02006AE656 /* CoinDetails.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoinDetails.swift; sourceTree = "<group>"; };
+		FD175ED12E61FB80006AE656 /* CoinDetailsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoinDetailsViewModel.swift; sourceTree = "<group>"; };
+		FD175ED32E61FCEE006AE656 /* FetchCoinDetailUsecase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FetchCoinDetailUsecase.swift; sourceTree = "<group>"; };
+		FD175ED52E61FEB4006AE656 /* CoinDetailsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoinDetailsView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FD175E872E602732006AE656 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		FD175E812E602732006AE656 = {
+			isa = PBXGroup;
+			children = (
+				FD175E8C2E602732006AE656 /* MCrypto */,
+				FD175E8B2E602732006AE656 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FD175E8B2E602732006AE656 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FD175E8A2E602732006AE656 /* MCrypto.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FD175E8C2E602732006AE656 /* MCrypto */ = {
+			isa = PBXGroup;
+			children = (
+				FD175ECB2E606E44006AE656 /* App */,
+				FD175EAC2E603311006AE656 /* Services */,
+				FD175EAB2E60330C006AE656 /* Models */,
+				FD175EA82E6032CB006AE656 /* Features */,
+				FD175E9B2E6029AD006AE656 /* Core */,
+				FD175E8D2E602732006AE656 /* MCryptoApp.swift */,
+				FD175E8F2E602732006AE656 /* ContentView.swift */,
+				FD175E912E602734006AE656 /* Assets.xcassets */,
+				FD175E932E602734006AE656 /* Preview Content */,
+			);
+			path = MCrypto;
+			sourceTree = "<group>";
+		};
+		FD175E932E602734006AE656 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				FD175E942E602734006AE656 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		FD175E9B2E6029AD006AE656 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				FD175EAD2E603408006AE656 /* Utility */,
+				FD175EA72E6031BD006AE656 /* Networking */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		FD175EA72E6031BD006AE656 /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				FD175E9C2E6029C9006AE656 /* NetworkClient.swift */,
+				FD175E9E2E602A55006AE656 /* NetworkError.swift */,
+				FD175EA02E602A5D006AE656 /* Endpoint.swift */,
+				FD175EA22E602C07006AE656 /* APIServiceClient.swift */,
+				FD175EA42E602FE1006AE656 /* APIServiceMockClient.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		FD175EA82E6032CB006AE656 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				FD175EC72E606C02006AE656 /* Common */,
+				FD175EBD2E6043F7006AE656 /* CoinList */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		FD175EAB2E60330C006AE656 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				FD175EB62E6036F4006AE656 /* Coin.swift */,
+				FD175ECF2E61FA02006AE656 /* CoinDetails.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		FD175EAC2E603311006AE656 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				FD175EBA2E603768006AE656 /* CoinGeckoService */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		FD175EAD2E603408006AE656 /* Utility */ = {
+			isa = PBXGroup;
+			children = (
+				FD175EB02E603446006AE656 /* ServiceConstants.swift */,
+			);
+			path = Utility;
+			sourceTree = "<group>";
+		};
+		FD175EBA2E603768006AE656 /* CoinGeckoService */ = {
+			isa = PBXGroup;
+			children = (
+				FD175EB42E603598006AE656 /* CoinGeckoService.swift */,
+				FD175EB82E603761006AE656 /* CoinGeckoListService.swift */,
+				FD175EBB2E603CF1006AE656 /* CoinGeckoEndpoints.swift */,
+			);
+			path = CoinGeckoService;
+			sourceTree = "<group>";
+		};
+		FD175EBD2E6043F7006AE656 /* CoinList */ = {
+			isa = PBXGroup;
+			children = (
+				FD175EC42E606760006AE656 /* CoinListView */,
+				FD175EC12E606547006AE656 /* ViewModel */,
+				FD175EBE2E60440E006AE656 /* Usecase */,
+			);
+			path = CoinList;
+			sourceTree = "<group>";
+		};
+		FD175EBE2E60440E006AE656 /* Usecase */ = {
+			isa = PBXGroup;
+			children = (
+				FD175EBF2E60441F006AE656 /* FetchCoinUsecase.swift */,
+				FD175ED32E61FCEE006AE656 /* FetchCoinDetailUsecase.swift */,
+			);
+			path = Usecase;
+			sourceTree = "<group>";
+		};
+		FD175EC12E606547006AE656 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				FD175EC22E60654E006AE656 /* CoinListViewModel.swift */,
+				FD175ED12E61FB80006AE656 /* CoinDetailsViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		FD175EC42E606760006AE656 /* CoinListView */ = {
+			isa = PBXGroup;
+			children = (
+				FD175EC52E606775006AE656 /* CoinListView.swift */,
+				FD175ED52E61FEB4006AE656 /* CoinDetailsView.swift */,
+			);
+			path = CoinListView;
+			sourceTree = "<group>";
+		};
+		FD175EC72E606C02006AE656 /* Common */ = {
+			isa = PBXGroup;
+			children = (
+				FD175EC82E606C0D006AE656 /* Model */,
+			);
+			path = Common;
+			sourceTree = "<group>";
+		};
+		FD175EC82E606C0D006AE656 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				FD175EC92E606C16006AE656 /* AlertItem.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		FD175ECB2E606E44006AE656 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				FD175ECC2E606E49006AE656 /* DI */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		FD175ECC2E606E49006AE656 /* DI */ = {
+			isa = PBXGroup;
+			children = (
+				FD175ECD2E606E50006AE656 /* AppContainer.swift */,
+			);
+			path = DI;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FD175E892E602732006AE656 /* MCrypto */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FD175E982E602734006AE656 /* Build configuration list for PBXNativeTarget "MCrypto" */;
+			buildPhases = (
+				FD175E862E602732006AE656 /* Sources */,
+				FD175E872E602732006AE656 /* Frameworks */,
+				FD175E882E602732006AE656 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MCrypto;
+			productName = MCrypto;
+			productReference = FD175E8A2E602732006AE656 /* MCrypto.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FD175E822E602732006AE656 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					FD175E892E602732006AE656 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = FD175E852E602732006AE656 /* Build configuration list for PBXProject "MCrypto" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FD175E812E602732006AE656;
+			productRefGroup = FD175E8B2E602732006AE656 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FD175E892E602732006AE656 /* MCrypto */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FD175E882E602732006AE656 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FD175E952E602734006AE656 /* Preview Assets.xcassets in Resources */,
+				FD175E922E602734006AE656 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FD175E862E602732006AE656 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FD175EA52E602FE1006AE656 /* APIServiceMockClient.swift in Sources */,
+				FD175ECA2E606C16006AE656 /* AlertItem.swift in Sources */,
+				FD175ECE2E606E50006AE656 /* AppContainer.swift in Sources */,
+				FD175ED02E61FA02006AE656 /* CoinDetails.swift in Sources */,
+				FD175E902E602732006AE656 /* ContentView.swift in Sources */,
+				FD175ED22E61FB80006AE656 /* CoinDetailsViewModel.swift in Sources */,
+				FD175EB92E603761006AE656 /* CoinGeckoListService.swift in Sources */,
+				FD175ED62E61FEB4006AE656 /* CoinDetailsView.swift in Sources */,
+				FD175E9F2E602A55006AE656 /* NetworkError.swift in Sources */,
+				FD175EB12E603446006AE656 /* ServiceConstants.swift in Sources */,
+				FD175EC62E606775006AE656 /* CoinListView.swift in Sources */,
+				FD175E8E2E602732006AE656 /* MCryptoApp.swift in Sources */,
+				FD175EA32E602C07006AE656 /* APIServiceClient.swift in Sources */,
+				FD175EB52E603598006AE656 /* CoinGeckoService.swift in Sources */,
+				FD175E9D2E6029C9006AE656 /* NetworkClient.swift in Sources */,
+				FD175ED42E61FCEE006AE656 /* FetchCoinDetailUsecase.swift in Sources */,
+				FD175EBC2E603CF1006AE656 /* CoinGeckoEndpoints.swift in Sources */,
+				FD175EB72E6036F4006AE656 /* Coin.swift in Sources */,
+				FD175EC02E60441F006AE656 /* FetchCoinUsecase.swift in Sources */,
+				FD175EA12E602A5D006AE656 /* Endpoint.swift in Sources */,
+				FD175EC32E60654E006AE656 /* CoinListViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		FD175E962E602734006AE656 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		FD175E972E602734006AE656 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		FD175E992E602734006AE656 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"MCrypto/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dailycrypto.mcrypto.MCrypto;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FD175E9A2E602734006AE656 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"MCrypto/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dailycrypto.mcrypto.MCrypto;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FD175E852E602732006AE656 /* Build configuration list for PBXProject "MCrypto" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FD175E962E602734006AE656 /* Debug */,
+				FD175E972E602734006AE656 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FD175E982E602734006AE656 /* Build configuration list for PBXNativeTarget "MCrypto" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FD175E992E602734006AE656 /* Debug */,
+				FD175E9A2E602734006AE656 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FD175E822E602732006AE656 /* Project object */;
+}
